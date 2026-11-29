@@ -16,7 +16,7 @@ jobs:
 
     steps:
       - name: Run PR Agent
-        uses: the-pr-agent/pr-agent@1507afe9b39529e737ddc9421a19cbd1f021374c # main
+        uses: the-pr-agent/pr-agent@25dd243389efbad2f529d99f45a73786cd3b33ec # main
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           OPENROUTER__KEY: ${{ secrets.OPENROUTER_CI_KEY }}
