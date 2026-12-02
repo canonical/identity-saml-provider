@@ -6,6 +6,8 @@ on:
   push:
     branches:
       - "main"
+    paths-ignore:
+      - "openspec/**"
     tags:
       - "v**"
   pull_request:
@@ -20,10 +22,6 @@ jobs:
   pre-commit:
     if: ${{ github.event_name == 'pull_request' }}
     uses: ./.github/workflows/pre-commit.yaml
-
-  openspec-check:
-    if: ${{ github.event_name == 'pull_request' }}
-    uses: ./.github/workflows/openspec-check.yaml
 
   build:
     uses: canonical/identity-team/.github/workflows/_rock-build.yaml@757289bb4cb3ca639bbc49945b07749a6432c4a0 # v1.20.1
