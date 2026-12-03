@@ -24,7 +24,7 @@ jobs:
     uses: ./.github/workflows/pre-commit.yaml
 
   build:
-    uses: canonical/identity-team/.github/workflows/_rock-build.yaml@757289bb4cb3ca639bbc49945b07749a6432c4a0 # v1.20.1
+    uses: canonical/identity-team/.github/workflows/_rock-build.yaml@740d2652da0eb646fa9091d9ca4801a159598a77 # v1.22.0
 
   unit-test:
     uses: ./.github/workflows/unittest.yaml
@@ -32,6 +32,6 @@ jobs:
   gh-publish:
     if: ${{ (github.ref == 'refs/heads/main') || (github.ref_type == 'tag') }}
     needs: [ build, unit-test ]
-    uses: canonical/identity-team/.github/workflows/_rock-gh-publish.yaml@757289bb4cb3ca639bbc49945b07749a6432c4a0 # v1.20.1
+    uses: canonical/identity-team/.github/workflows/_rock-gh-publish.yaml@740d2652da0eb646fa9091d9ca4801a159598a77 # v1.22.0
     with:
       rock: ${{ needs.build.outputs.rock }}
