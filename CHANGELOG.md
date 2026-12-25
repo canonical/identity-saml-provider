@@ -1,5 +1,23 @@
 # Changelog
 
+## [0.2.3](https://github.com/canonical/identity-saml-provider/compare/v0.2.2...v0.2.3) (2026-12-25)
+
+
+### Bug Fixes
+
+* **deps:** update go deps ([1d51c5c](https://github.com/canonical/identity-saml-provider/commit/1d51c5c0da63353d5640df6b288284e3428125de))
+* **deps:** update go deps (minor) ([#462](https://github.com/canonical/identity-saml-provider/issues/462)) ([a7be95d](https://github.com/canonical/identity-saml-provider/commit/a7be95d4e9d30a082c5fd8d8c8d4e4499cacfe72))
+* **deps:** update go deps to v1.48.0 ([1e8237e](https://github.com/canonical/identity-saml-provider/commit/1e8237e5539cf1ecd0db46f38071b6a54b553a48))
+* **deps:** update go deps to v1.48.0 ([#460](https://github.com/canonical/identity-saml-provider/issues/460)) ([0c2501a](https://github.com/canonical/identity-saml-provider/commit/0c2501a373e87a9a473ec02e6d5da5de2d3ac4c3))
+* **deps:** update module github.com/coreos/go-oidc/v3 to v3.22.0 ([83c0f74](https://github.com/canonical/identity-saml-provider/commit/83c0f74564faca6ee7ffc29be2e4a09fa1a62965))
+* **deps:** update module github.com/coreos/go-oidc/v3 to v3.22.0 ([#459](https://github.com/canonical/identity-saml-provider/issues/459)) ([b10d399](https://github.com/canonical/identity-saml-provider/commit/b10d3994acaa4373e11c2d2750fa531288d4f65d))
+* **deps:** update module github.com/crewjam/saml to v0.6.5 ([8cb1d7e](https://github.com/canonical/identity-saml-provider/commit/8cb1d7ee836fb6c277b46ee0366847ffb64fb1f4))
+* **deps:** update module github.com/crewjam/saml to v0.6.5 ([#472](https://github.com/canonical/identity-saml-provider/issues/472)) ([66db023](https://github.com/canonical/identity-saml-provider/commit/66db023cdeab7010570d7b703c6dda4af88fe8fe))
+* **deps:** update module github.com/jackc/pgx/v5 to v5.14.0 ([382a25d](https://github.com/canonical/identity-saml-provider/commit/382a25dfa47d029967b9aecc220b3d639178a9a4))
+* **deps:** update module github.com/jackc/pgx/v5 to v5.14.0 ([#473](https://github.com/canonical/identity-saml-provider/issues/473)) ([33a2cbc](https://github.com/canonical/identity-saml-provider/commit/33a2cbc24f7eecd5c80c0c1bb6e188736483ba48))
+* **deps:** update module github.com/pressly/goose/v3 to v3.30.2 ([7a24ba3](https://github.com/canonical/identity-saml-provider/commit/7a24ba3110432be4275767e3c8f12fc20caf5622))
+* **deps:** update module github.com/pressly/goose/v3 to v3.30.2 ([#442](https://github.com/canonical/identity-saml-provider/issues/442)) ([69ec529](https://github.com/canonical/identity-saml-provider/commit/69ec5299e38ae463bf6e1164cc0b50c8d69293ab))
+
 ## [0.2.2](https://github.com/canonical/identity-saml-provider/compare/v0.2.1...v0.2.2) (2026-11-18)
 
 
